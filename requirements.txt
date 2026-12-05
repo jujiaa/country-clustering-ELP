@@ -1,6 +1,7 @@
 streamlit
 pandas
-numpy
+numpy==1.26.4
 joblib
+scipy==1.15.2
 scikit-learn==1.6.1
-scikit-learn-extra
+scikit-learn-extra==0.3.0
